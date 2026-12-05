@@ -2,7 +2,7 @@
 
 🎬 Vídeo: https://www.youtube.com/watch?v=3U8jk69yt3M
 
-[![Modelo a Tu Manera](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-modelo-do-seu-jeito/guia/es/)
+[![Modelo a Tu Manera](https://linnoff88-dev.github.io/arckhe-modelo-do-seu-jeito/guia/)](https://linnoff88-dev.github.io/arckhe-modelo-do-seu-jeito/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
